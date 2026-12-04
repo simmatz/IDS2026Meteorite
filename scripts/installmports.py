@@ -13,6 +13,12 @@ def install_matplot():
 
 def install_scikit():
     subprocess.run([sys.executable, "-m", "pip", "install", "scikit-learn"], check=True)
+#if you want to redo the plots
+
+#def install_cartopy():
+#    subprocess.run([sys.executable, "-m", "pip", "install", "cartopy"], check=True)
+
+
 
 
 if __name__ == "__main__":
@@ -27,6 +33,9 @@ if __name__ == "__main__":
         from sklearn.linear_model import Ridge, LogisticRegression
         from sklearn.ensemble import RandomForestRegressor, RandomForestClassifier
         from sklearn.metrics import (mean_absolute_error, root_mean_squared_error, r2_score, accuracy_score, f1_score, roc_auc_score)
+        #import cartopy.crs as ccrs
+        #import cartopy.feature as cfeature
+
     except ImportError:
         install_numpy()
         import numpy as np
@@ -42,4 +51,7 @@ if __name__ == "__main__":
         from sklearn.linear_model import Ridge, LogisticRegression
         from sklearn.ensemble import RandomForestRegressor, RandomForestClassifier
         from sklearn.metrics import (mean_absolute_error, root_mean_squared_error, r2_score, accuracy_score, f1_score, roc_auc_score)
+        #install_cartopy()
+        #import cartopy.crs as ccrs
+        #import cartopy.feature as cfeature
 
