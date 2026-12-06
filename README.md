@@ -19,6 +19,7 @@ Meteorite_Landings.csv  - NASA Open Data Portal, "Meteorite Landings"
 - plots (folder) - contains various plots we made with the data
 - scripts (folder) - .py files with the needed imports and the code for cleaning the data. 
 - AwarenessScoreCalculator.ipynb - jupyter notebook containing the code for the Awareness Score Calculator
+- F7.pdf - the pdf file of our Poster
 - README.md - this file
 - model_plots.ipynb - jupyter notebook containing the python code for the models and plots
 
